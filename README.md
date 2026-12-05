@@ -7,7 +7,7 @@ randomisation).
 
 ## The robots
 
-| | SKU1 | SKU2 |
+| | Mini Pupper 4 (SKU1) | Mini Pupper 4+ (SKU2) |
 |---|---|---|
 | In simulation | <img src="docs/media/sku1.png" width="320" alt="SKU1 standing in simulation"> | <img src="docs/media/sku2.png" width="320" alt="SKU2 standing in simulation, with the optional lidar"> |
 | Body | short | long |
